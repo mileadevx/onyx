@@ -373,9 +373,9 @@ botocore==1.39.11 \
     #   aiobotocore
     #   boto3
     #   s3transfer
-braintrust==0.3.9 \
-    --hash=sha256:2b903671837dea85d74e984403f154b60b77a3dde4c0bffa17121fdcb24f18d0 \
-    --hash=sha256:8c56ccb214bb102291968cdda67d7bf36a4b01fefc6b1998e53c272379eacab3
+braintrust==0.28.0 \
+    --hash=sha256:2d8696e59a63dedd5eaa3ef001538d33090ea3ba8a445b519967614e68d4e545 \
+    --hash=sha256:4f99a4c6854a76e697fd6325394c7a075856409325f3acf89f02e857ed566171
 brotli==1.2.0 \
     --hash=sha256:0cf8c3b8ba93d496b2fae778039e2f5ecc7cff99df84df337ca31d8f2252896c \
     --hash=sha256:1b1d6a4efedd53671c793be6dd760fcf2107da3a52331ad9ea429edf0902f27a \
