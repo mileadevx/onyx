@@ -86,7 +86,7 @@ jobs:
     # Decides whether the playwright matrix runs. On pull_request / merge_group
     # we use paths-filter; on push (tags, release branches) we default to
     # `true` so everything runs.
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 5
     # paths-filter needs pull-requests:read to list PR files on private repos (no-op on public).
     permissions:

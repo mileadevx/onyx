@@ -26,7 +26,7 @@ permissions:
   contents: read
 jobs:
   Deploy-Storybook:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment: ci-protected
     timeout-minutes: 30
     steps:
@@ -54,7 +54,7 @@ jobs:
   notify-slack-on-failure:
     needs: Deploy-Storybook
     if: always() && needs.Deploy-Storybook.result == 'failure'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment: ci-protected
     timeout-minutes: 10
     steps:
