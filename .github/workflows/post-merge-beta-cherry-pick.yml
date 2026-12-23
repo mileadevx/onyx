@@ -20,7 +20,7 @@ jobs:
       merge_commit_sha: ${{ steps.gate.outputs.merge_commit_sha }}
       merged_by: ${{ steps.gate.outputs.merged_by }}
       gate_error: ${{ steps.gate.outputs.gate_error }}
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 10
     steps:
       - name: Resolve merged PR and checkbox state
@@ -90,7 +90,7 @@ jobs:
       cherry_pick_pr_url: ${{ steps.run_cherry_pick.outputs.pr_url }}
       cherry_pick_reason: ${{ steps.run_cherry_pick.outputs.reason }}
       cherry_pick_details: ${{ steps.run_cherry_pick.outputs.details }}
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 45
     steps:
       - name: Mint GitHub App installation token

@@ -7,7 +7,7 @@ on:
 
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     # Pin Node by image digest. The container ships with Node baked in, so npm publish
     # and its OIDC trusted-publishing flow work without any toolcache restore —
     # mitigates zizmor's cache-poisoning class of finding at the source rather than

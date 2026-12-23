@@ -8,7 +8,7 @@ on:
 
 jobs:
   sync-foss:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment: ci-protected
     timeout-minutes: 45
     permissions:
