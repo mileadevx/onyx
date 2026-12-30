@@ -8,7 +8,7 @@ on:
 
 jobs:
   sync-foss:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     environment: ci-protected
     timeout-minutes: 45
     permissions:

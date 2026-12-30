@@ -51,7 +51,7 @@ jobs:
     # Decides whether the integration test matrix runs. On pull_request /
     # merge_group we use paths-filter; on push (tags) we default to `true` so
     # everything runs.
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 5
     # paths-filter needs pull-requests:read to list PR files on private repos (no-op on public).
     permissions:

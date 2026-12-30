@@ -40,7 +40,7 @@ env:
 
 jobs:
   craft-compose-tests:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 15
 
     env:

@@ -21,7 +21,7 @@ env:
 
 jobs:
   detect-modules:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 10
     outputs:
       modules: ${{ steps.set-modules.outputs.modules }}
@@ -34,7 +34,7 @@ jobs:
 
   golang:
     needs: detect-modules
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 10
     strategy:
       matrix:

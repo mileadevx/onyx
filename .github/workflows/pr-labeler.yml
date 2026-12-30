@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   validate_pr_title:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 45
     steps:
       - name: Check PR title for Conventional Commits

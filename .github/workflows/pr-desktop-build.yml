@@ -24,7 +24,7 @@ permissions:
 jobs:
   build-desktop:
     name: Build Desktop (${{ matrix.platform }})
-    runs-on: ${{ matrix.os }}
+    runs-on: ${{ matrix.os == 'ubuntu-latest' && vars.CI_LINUX_RUNNER || matrix.os }}
     timeout-minutes: 60
     strategy:
       fail-fast: false
